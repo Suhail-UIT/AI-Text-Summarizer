@@ -1,0 +1,19 @@
+python -m venv env
+
+env\Scripts\Activate
+
+pip install flask flask-cors openai PyPDF youtube-transcript-api python-dotenv
+
+pip install pymupdf
+
+python app.py
+
+-------------------------------------------------------------------------------------
+
+
+
+pip install pymupdf
+
+import fitz
+
+pip install flask
